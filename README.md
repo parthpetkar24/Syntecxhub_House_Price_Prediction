@@ -13,7 +13,7 @@ The model uses **Multiple Linear Regression** with feature scaling.
 ## 📂 Project Structure
 
 ```
-house_price
+Syntecxhub_House_Price_Prediction/
 ├── homeprices.py
 ├── homeprices.csv
 ├── requirements.txt
@@ -149,7 +149,3 @@ Predicted House Price = ...
 Parth Petkar
 
 ---
-
-## 📜 License
-
-This project is open-source and free to use.
